@@ -18,3 +18,4 @@ This project is a modern implementation of the classic dice game Tenzies. It ser
 * **Roll Tracking:** Tracks and displays the current number of rolls.
 * **Best Score Tracking:** Saves and displays the best (lowest) roll count achieved.
 * **Confetti Celebration:** A visual reward for winning the game.
+# Tenzies-Game
